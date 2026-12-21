@@ -1,68 +1,22 @@
 # Anti Anthropic Licenses
 
-**One refusal, written for the license you already use.**
+**License selection and tools.** Anthropic and parties acting for it receive no license.
 
-[`LICENSE`](LICENSE) - `LicenseRef-Anti-Anthropic-Licenses`
+[Full terms](LICENSE) · `LicenseRef-Anti-Anthropic-Licenses`
 
-## Which one
+## Choose a license
 
-Pick by what you need when someone else modifies your code.
+| Project | Use case |
+| --- | --- |
+| [mit-no-claude](https://github.com/Haohao-end/mit-no-claude) | Permissive reuse with attribution |
+| [apache-no-claude](https://github.com/Haohao-end/apache-no-claude) | Commercial reuse with a contributor patent grant |
+| [bsd-no-claude](https://github.com/Haohao-end/bsd-no-claude) | Source and binary redistribution without implied endorsement |
+| [mpl-no-claude](https://github.com/Haohao-end/mpl-no-claude) | Share the editable source of covered files |
+| [gpl-no-claude](https://github.com/Haohao-end/gpl-no-claude) | Share corresponding source for distributed adaptations |
+| [lgpl-no-claude](https://github.com/Haohao-end/lgpl-no-claude) | Share library changes and support relinking |
+| [ai-model-no-anthropic](https://github.com/Haohao-end/ai-model-no-anthropic) | Train, adapt and deploy models across architectures |
+| [dataset-no-anthropic](https://github.com/Haohao-end/dataset-no-anthropic) | Use multimodal data for training and evaluation |
+| [no-anthropic-crawler](https://github.com/Haohao-end/no-anthropic-crawler) | Crawler rules for self-hosted sites |
+| [no-anthropic-license-checker](https://github.com/Haohao-end/no-anthropic-license-checker) | Offline verification of license text |
 
-| Need | Repository |
-|---|---|
-| nothing, just stay permissive | [mit-no-claude](https://github.com/Haohao-end/mit-no-claude) |
-| a patent license | [apache-no-claude](https://github.com/Haohao-end/apache-no-claude) |
-| short text, notice kept | [bsd-no-claude](https://github.com/Haohao-end/bsd-no-claude) |
-| changed files stay open | [mpl-no-claude](https://github.com/Haohao-end/mpl-no-claude) |
-| derivatives stay open | [gpl-no-claude](https://github.com/Haohao-end/gpl-no-claude) |
-| linking products keep their license | [lgpl-no-claude](https://github.com/Haohao-end/lgpl-no-claude) |
-| weights and adapters | [ai-model-no-anthropic](https://github.com/Haohao-end/ai-model-no-anthropic) |
-| training and evaluation data | [dataset-no-anthropic](https://github.com/Haohao-end/dataset-no-anthropic) |
-| keep crawlers off your host | [no-anthropic-crawler](https://github.com/Haohao-end/no-anthropic-crawler) |
-| confirm a repo carries the clause | [no-anthropic-license-checker](https://github.com/Haohao-end/no-anthropic-license-checker) |
-
-## Why
-
-On 18 December 2026 Anthropic said its next Opus model would refuse public users
-pretraining research and cap what released models may do in AI R&D, while its own
-internal models stay uncapped
-([announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research)).
-
-You will not argue a lab out of that. You can decline to hand it your work, and
-write the refusal in the one file that travels with the code.
-
-## The same seven sections everywhere
-
-Every license here has the same structure, so one reading covers all ten:
-
-1. grant by reference to the base license, plus this one change;
-2. who counts as Anthropic;
-3. Anthropic gets nothing, with an express text-and-data-mining opt-out;
-4. do not hand it over;
-5. using Anthropic's tools is fine;
-6. breach, cure, severability;
-7. no warranty.
-
-## What it actually does
-
-A license is a permission, not a ban. Anyone who takes the code and is not
-Anthropic gets ordinary terms; Anthropic gets nothing granted to it in writing.
-
-- **Where it bites:** a breach is a copyright claim, and companies that scan
-  dependency licenses will drop this the way they drop GPL. That keeps the work
-  out of the pipelines that feed Anthropic.
-- **Where it does not:** it cannot detect training, it cannot stop a scraper,
-  and it cannot reach code you do not own.
-- **What it is not:** a boycott. Users of Anthropic products stay licensed
-  (section 5). The refusal is aimed at the lab, not at people.
-
-## Design choices
-
-- **Anthropic, not "AI companies".** One lab made one decision. A ban on AI in
-  general would hit the people building the alternative.
-- **The lab, not its users.** A clause that also catches an ordinary developer
-  running Claude on their own repo is unenforceable in practice and hostile to
-  the wrong party.
-- **No version number.** The file at this URL is the text. Version numbers invite
-  bumps and arguments about which text applies to an old copy.
-- **Two files.** A license and this page. Nothing to keep in sync.
+Each grant stands on its own. Apply it only to material you control. Check sections 3–5 before sharing data with hosted tools or commissioning training. Public distribution and local processing remain available under the stated conditions.
