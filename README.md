@@ -33,7 +33,7 @@ write the refusal in the one file that travels with the code.
 
 ## The same seven sections everywhere
 
-Every license here has the same structure, so one reading covers all ten:
+Every license here has the same seven sections, so one reading covers any of them:
 
 1. grant by reference to the base license, plus this one change;
 2. who counts as Anthropic;
@@ -75,3 +75,11 @@ Anthropic gets ordinary terms; Anthropic gets nothing granted to it in writing.
 - **Upstream code stays upstream.** Only apply this to work you own or may
   relicense. Never strip MIT, Apache-2.0, BSD or GPL notices from dependencies
   or forks.
+
+## Origin
+
+The idea started with [the-shop/mitnc](https://github.com/the-shop/mitnc), published
+on 19 December 2026 for MIT. These are a rewrite rather than a copy: a different
+clause structure that refers to the base license instead of restating it, other
+license families, and the hole in its wording closed - whether an ordinary user
+of an Anthropic product stays licensed.
